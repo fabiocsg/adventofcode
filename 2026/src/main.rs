@@ -27,6 +27,7 @@ fn main() {
 
     let solver: fn(&str) = match day {
         1 => solve::<day01::Solver>,
+        2 => solve::<day02::Solver>,
         _ => {
             println!("Not there yet ;)");
             return;
