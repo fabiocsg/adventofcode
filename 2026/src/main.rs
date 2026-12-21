@@ -33,6 +33,7 @@ fn main() {
         5 => solve::<day05::Solver>,
         6 => solve::<day06::Solver>,
         7 => solve::<day07::Solver>,
+        8 => solve::<day08::Solver>,
         _ => {
             println!("Not there yet ;)");
             return;
