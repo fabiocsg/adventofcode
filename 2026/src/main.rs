@@ -36,6 +36,7 @@ fn main() {
         8 => solve::<day08::Solver>,
         9 => solve::<day09::Solver>,
         10 => solve::<day10::Solver>,
+        11 => solve::<day11::Solver>,
         _ => {
             println!("Not there yet ;)");
             return;
